@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio de Evidencias - Administración del Mantenimiento</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background-color: #111827;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 40px auto;
+      background-color: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1e3a8a;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #60a5fa;
+      padding-bottom: 10px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background-color: #f8fafc;
+      border-left: 5px solid #2563eb;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .evidencia {
+      background-color: #eff6ff;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    footer {
+      background-color: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size: 2rem;
+      }
+
+      section{
+        margin: 20px;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Portafolio de Evidencias</h1>
+    <p>Administración del Mantenimiento</p>
+    <p>Alumno: Javier Mendez Gomez</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#introduccion">Introducción</a></li>
+      <li><a href="#materia">Caracterización</a></li>
+      <li><a href="#unidad1">Unidad I</a></li>
+      <li><a href="#unidad2">Unidad II</a></li>
+      <li><a href="#unidad3">Unidad III</a></li>
+      <li><a href="#evidencias">Evidencias</a></li>
+      <li><a href="#conclusion">Conclusión</a></li>
+      <li><a href="#bibliografia">Bibliografía</a></li>
+    </ul>
+  </nav>
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>
+      Bienvenido a mi portafolio de evidencias de la materia Administración del Mantenimiento.
+      En esta página se presentan las actividades, tareas, investigaciones y prácticas realizadas durante el curso.
+    </p>
+
+    <img src="https://www.productivity-la.com/s/cc_images/teaserbox_903871980.jpg?t=1597694048" alt="Industria">
+  </section>
+
+  <section id="introduccion">
+    <h2>Introducción</h2>
+    <p>
+      La administración del mantenimiento es una disciplina importante dentro de la ingeniería industrial,
+      ya que permite garantizar el correcto funcionamiento de máquinas, herramientas y equipos.
+      Gracias al mantenimiento preventivo, correctivo y predictivo, las empresas pueden reducir costos,
+      evitar fallas y mejorar la productividad.
+    </p>
+  </section>
+
+  <section id="materia">
+    <h2>Caracterización de la Materia</h2>
+    <p>
+      La materia de Administración del Mantenimiento tiene como objetivo enseñar los conceptos,
+      técnicas y estrategias utilizadas para conservar equipos industriales en óptimas condiciones.
+      También permite desarrollar habilidades para analizar fallas, programar mantenimientos y mejorar
+      la eficiencia en las empresas.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Mantenimiento Preventivo</h3>
+        <p>Ayuda a prevenir fallas antes de que ocurran.</p>
+      </div>
+
+      <div class="card">
+        <h3>Mantenimiento Correctivo</h3>
+        <p>Se realiza cuando un equipo ya presentó una falla.</p>
+      </div>
+
+      <div class="card">
+        <h3>Mantenimiento Predictivo</h3>
+        <p>Permite detectar problemas mediante análisis y monitoreo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="unidad1">
+    <h2>Unidad I - Tipos de Mantenimiento</h2>
+
+    <p>
+      En esta unidad se estudiaron los diferentes tipos de mantenimiento utilizados en la industria.
+    </p>
+
+    <ul>
+      <li>Mantenimiento preventivo
+        <ul>
+            <li><a href="https://drive.google.com/file/d/1SAGlai2q3N9WDk1tlOvS9xDOeCOp8sLI/view?usp=share_link" target="_blank">Cuadros didacticos</a></li>
+        </ul>
+      </li>
+      <li>Mantenimiento correctivo
+        <ul>
+             <li><a href="https://drive.google.com/file/d/1xbjpf1w5W3nKftWt4bZ6XCvGOnBuHWht/view?usp=share_link" target="_blank">Cuadros didacticos</a></li>
+        </ul>
+        
+      </li>
+      <li>Mantenimiento predictivo</li>
+      <li>Mantenimiento autónomo</li>
+    </ul>
+
+    <div class="evidencia">
+      <h3>Evidencias</h3>
+      <p>.</p>
+    </div>
+  </section>
+
+  <section id="unidad2">
+    <h2>Unidad II - Ingeniería Industrial y Distribución de Planta</h2>
+
+    <p>
+      En esta unidad se analizaron los conceptos relacionados con la ingeniería industrial,
+      distribución de planta y la importancia del mantenimiento dentro de los procesos productivos.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Distribución de Planta</h3>
+        <p>Organización estratégica de áreas de trabajo para mejorar procesos.</p>
+      </div>
+       <ul>
+             <li><a href="https://docs.google.com/spreadsheets/d/1-C72oRhjd98i5WJkgNimCsqax_gAk_zr/edit?usp=share_link&ouid=101509495531783946786&rtpof=true&sd=true" target="_blank">Cuadros didacticos</a></li>
+        </ul>
+
+      <div class="card">
+        <h3>Seguridad Industrial</h3>
+        <p>Importancia de mantener espacios seguros y eficientes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="unidad3">
+    <h2>Unidad III - Indicadores y Disponibilidad</h2>
+
+    <p>
+      Se realizaron ejercicios sobre indicadores de mantenimiento,
+      porcentaje de disponibilidad y tiempo de operación de maquinaria.
+    </p>
+   <ul>
+             <li><a href="https://drive.google.com/file/d/10TCRjmtDvXdJsT_JY9sFl6c3uLlTUbl7/view?usp=share_link" target="_blank">Cuadros didacticos</a></li>
+        </ul>
+    <div class="evidencia">
+      <h3>Ejemplo de indicador</h3>
+      <p>
+        Disponibilidad = Horas de operación / Horas trabajadas
+      </p>
+    </div>
+  </section id="unidad4">
+    <h2>Unidad IIII - Proteccion y lubricacion de equipos </h2>
+
+    <p>
+      Se realizaron ejercicios sobre indicadores de mantenimiento,
+      porcentaje de disponibilidad y tiempo de operación de maquinaria.
+    </p>
+<ul>
+             <li><a href="https://drive.google.com/file/d/1hRBGFcGIAJSYm52WhiGnYBtl1LkOX0kN/view?usp=share_link" target="_blank">Cuadros didacticos</a></li>
+        </ul>
+        <ul>
+             <li><a href="https://drive.google.com/file/d/1sIkIYF7LHN_-Uc3jHGeoo8g8FFh9D6pI/view?usp=share_link" target="_blank">Cuadros didacticos</a></li>
+        </ul>
+
+  
+
+  <section id="evidencias">
+    <h2>Evidencias</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Tareas</h3>
+        <p>Tareas que nos permitieron conocer a fondo el mantenimiento.</p>
+      </div>
+
+      <div class="card">
+        <h3>Presentaciones</h3>
+        <p>Nos permitieron explorar mas acerca de los temas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Prácticas</h3>
+        <p>Conocimos como calcular eficiencias.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="conclusion">
+    <h2>Conclusión</h2>
+
+    <p>
+      Gracias a esta materia fue posible comprender la importancia del mantenimiento dentro de la industria,
+      así como las estrategias utilizadas para mejorar la eficiencia y productividad de los equipos.
+      Además, se desarrollaron conocimientos sobre seguridad, prevención de fallas y administración industrial.
+    </p>
+  </section>
+
+  <section id="bibliografia">
+    <h2>Bibliografía</h2>
+
+    <ul>
+      <li>Manual de Administración del Mantenimiento Industrial.</li>
+      <li>Apuntes y presentaciones de clase.</li>
+      <li>Investigaciones académicas sobre mantenimiento industrial.</li>
+      <li>Fuentes digitales y artículos educativos.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Portafolio de Evidencias | Administración del Mantenimiento</p>
+    <p>2026</p>
+  </footer>
+
+</body>
+</html>
